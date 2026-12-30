@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "description": "Open/Closed Principle, ou Princípio Aberto/Fechado, é um dos princípios fundamentais da programação orientada a objetos.",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
